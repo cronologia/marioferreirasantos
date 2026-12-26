@@ -6,8 +6,8 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/marioferreirasantos/",
-    "lastUpdated": "2026-09-08",
-    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). Three cautions govern almost every entry here. First, the work list: the fullest catalogue reached is published by the present-day, admirer-run Instituto Cultural Logos and derives from the philosopher's daughters — a family and admirer source, labeled as such wherever it is cited, and never turned into a neutral bibliography in this site's own voice. Second, the years: he self-published and re-edited constantly, and the catalogue and the Portuguese Wikipedia disagree about the first-edition year of at least five titles — on Filosofia Concreta the admirer site contradicts its own catalogue page. Each event records the earliest edition it can and flags the disagreement rather than choosing between them. Third, the size of the Enciclopédia das Ciências Filosóficas e Sociais is contested, and every figure on this site is attributed to whoever gave it: 52 (Olavo de Carvalho), 45 (English Wikipedia), “cerca de 50” (Moura & Azevêdo), and a catalogue numbering I–XLVIII that includes unpublished manuscripts and fragments. No source reached by this project supports the “100+ volume plan” that circulates online, and this site does not assert one. The establishment reaction closest to a contemporary verdict — Luís Washington Vita's dismissive 1953 review and his tepid 1968 obituary — is known here only through quotation in the secondary literature; the Revista Brasileira de Filosofia originals were not reached, so what those two texts actually say beyond the quoted lines is unchecked. Several sources resisted when the research was done on 12 August 2026: the É Realizações site, Vide Editorial, academia.edu, PhilPapers and SciELO were bot-walled, the Biblioteca Nacional's digitized newspapers were geo-blocked (so the Pelotas press evidence is cited second-hand through Pachêco's annexes), the Wayback availability API returned 429 for the whole session, and olavodecarvalho.org is a hijacked domain serving spam — his best-known essay on this subject is therefore cited through the IFE repost. Three negative findings are recorded rather than glossed: there is no entry for the philosopher in the CPDOC/FGV Dicionário Histórico-Biográfico Brasileiro (searched with a positive control), no estate site is confirmed to exist, and no 2007 centenary event was found. Dates not verified against a primary source are flagged. Corrections against primary sources are welcome.",
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). Three cautions govern almost every entry here. First, the work list: the fullest catalogue reached is published by the present-day, admirer-run Instituto Cultural Logos and derives from the philosopher's daughters — a family and admirer source, labeled as such wherever it is cited, and never turned into a neutral bibliography in this site's own voice. Second, the years: he self-published and re-edited constantly, and the catalogue and the Portuguese Wikipedia disagree about the first-edition year of at least five titles — on Filosofia Concreta the admirer site contradicts its own catalogue page. Each event records the earliest edition it can and flags the disagreement rather than choosing between them. Third, the size of the Enciclopédia das Ciências Filosóficas e Sociais is contested, and every figure on this site is attributed to whoever gave it: 52 (Olavo de Carvalho), 45 (English Wikipedia), “cerca de 50” (Moura & Azevêdo), and a catalogue numbering I–XLVIII that includes unpublished manuscripts and fragments. No source reached by this project supports the “100+ volume plan” that circulates online, and this site does not assert one. The nearest thing to a contemporary verdict from academic philosophy — Luís Washington Vita's 1953 review and his 1968 obituary — is known here only through quotation in the secondary literature; the Revista Brasileira de Filosofia originals were not reached, so what those two texts actually say beyond the quoted lines is unchecked. Several sources resisted when the research was done on 12 August 2026: the É Realizações site, Vide Editorial, academia.edu, PhilPapers and SciELO were bot-walled, the Biblioteca Nacional's digitized newspapers were geo-blocked (so the Pelotas press evidence is cited second-hand through Pachêco's annexes), the Wayback availability API returned 429 for the whole session, and olavodecarvalho.org is a hijacked domain serving spam — his best-known essay on this subject is therefore cited through the IFE repost. Three negative findings are recorded rather than glossed: there is no entry for the philosopher in the CPDOC/FGV Dicionário Histórico-Biográfico Brasileiro (searched with a positive control), no estate site is confirmed to exist, and no 2007 centenary event was found. Dates not verified against a primary source are flagged. Corrections against primary sources are welcome.",
     "vizChips": [
       { "href": "#chronology", "label": "📜 Chronology" },
       { "href": "#threads", "label": "🧵 Storylines" },
@@ -27,7 +27,7 @@
           "id": "anarchism",
           "label": "The anarchist milieu",
           "basis": "The scholarship on his militancy as a Christian anarchist at the Centro de Cultura Social in São Paulo from 1945 — Ramus in Verve (2008) and Braga in Revista Ítaca (2024) — together with the testimony of Jaime Cubero, who knew him there. This lane records association, influence and testimony, not a doctrinal claim about what his anarchism was.",
-          "sources": ["ramus-verve-2008", "braga-itaca-2024"]
+          "sources": ["ramus-verve-2008", "braga-itaca-2024", "pacheco-ufsc-2019"]
         },
         {
           "id": "works",
@@ -47,8 +47,8 @@
   "facts": [
     {
       "label": "Who",
-      "value": "Mário Ferreira dos Santos (1907–1968) — Brazilian philosopher, translator, journalist and self-publisher; author of the unfinished Enciclopédia das Ciências Filosóficas e Sociais and of the system he called “filosofia concreta”. He held no university chair, refused public posts, and sold his own books door to door on credit.",
-      "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs", "braga-itaca-2024"]
+      "value": "Mário Ferreira dos Santos (1907–1968) — Brazilian philosopher, translator, journalist and self-publisher; author of the unfinished Enciclopédia das Ciências Filosóficas e Sociais and of the system he called “filosofia concreta”. He held no university chair, was set on not accepting public office by Pachêco's account, and sold his own books door to door on credit.",
+      "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs", "braga-coimbra-2024"]
     },
     {
       "label": "Born",
@@ -67,8 +67,8 @@
     },
     {
       "label": "Formation",
-      "value": "Jesuit secondary schooling at the Gymnasio Gonzaga in Pelotas, 1916–1924 (not the Ginásio Anchieta named by some secondary accounts); then law and social sciences in Porto Alegre — 1925–1928 per Pachêco, graduating in 1930 per the Portuguese Wikipedia and the admirer-run Instituto Cultural Logos biography. The completion year is unresolved here.",
-      "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs", "icl-biografia"]
+      "value": "Jesuit secondary schooling at the Gymnasio Gonzaga in Pelotas, 1916–1924 (not the Ginásio Anchieta named by some secondary accounts); then law and social sciences in Porto Alegre — from 1925. Pachêco's narrative ends the course in 1928, but in Mário Ferreira dos Santos's own newspaper article of 19 December 1930, transcribed in the same dissertation, Santos writes that he had just gone to sit his last examinations; the admirer-run Instituto Cultural Logos biography also gives 1930.",
+      "sources": ["pacheco-ufsc-2019", "icl-biografia"]
     },
     {
       "label": "The Enciclopédia — how many volumes?",
@@ -77,17 +77,17 @@
     },
     {
       "label": "Principal works",
-      "value": "Se a Esfinge Falasse (1946, as Dan Andersen) · Teses da Existência e da Inexistência de Deus (1946, as Charles Duclos) · Realidade do Homem (1947, as Dan Andersen) · Filosofia e Cosmovisão (1952 per the catalogue, 1954 per the Portuguese Wikipedia; first edition under the Edanee imprint) · Lógica e Dialéctica (1953 / 1954) · Curso de Oratória e Retórica (1953; twelve editions, his commercial engine) · Técnica do Discurso Moderno (1953) · O Homem que Nasceu Póstumo (1954) · Análise Dialética do Marxismo (1954) · Tratado de Simbólica (1956 / 1955) · Pitágoras e o Tema do Número (1956 / 1960) · O Homem perante o Infinito (1956) · Noologia Geral (1956) · Filosofia Concreta (1957 / 1956; 4th revised edition in three volumes, 1961) · O Um e o Múltiplo em Platão (1958) · Métodos Lógicos e Dialécticos (1959) · Convite à Filosofia, Convite à Estética, Convite à Psicologia Prática (1961) · Dicionário de Filosofia e Ciências Culturais, four volumes (1963) · Invasão Vertical dos Bárbaros (1967) · A Sabedoria dos Princípios (1967), A Sabedoria da Unidade (1968), A Sabedoria do Ser e do Nada (1968, posthumous, two volumes) · posthumous: O Apocalipse de S. João (1998), A Sabedoria das Leis Eternas (2001), Cristianismo: a religião do Homem (2003), Homens da Tarde (2019, a novel written in the 1940s). Where two years are given, the first is the family-derived catalogue and the second the Portuguese Wikipedia; the disagreement is recorded, not resolved.",
-      "sources": ["icl-catalogo", "wikipedia-pt-mfs", "icl-biografia", "homens-da-tarde-gbooks"]
+      "value": "Se a Esfinge Falasse (1946, as Dan Andersen) · Teses da Existência e da Inexistência de Deus (1946, as Charles Duclos) · Realidade do Homem (1947, as Dan Andersen) · Filosofia e Cosmovisão (1952 per the catalogue, 1954 per the Portuguese Wikipedia; first edition under the Edanee imprint) · Lógica e Dialéctica (1953 / 1954) · Curso de Oratória e Retórica (1953; twelve editions, his commercial engine) · Técnica do Discurso Moderno (1953) · O Homem que Nasceu Póstumo (1954) · Análise Dialética do Marxismo (1954) · Tratado de Simbólica (1956 / 1955) · Pitágoras e o Tema do Número (1956 / 1960) · O Homem perante o Infinito (1956) · Noologia Geral (1956) · Filosofia Concreta (1957 / 1956; 3rd edition in three volumes, 1961, by its own imprint page; the catalogue calls it the 4th) · O Um e o Múltiplo em Platão (1958) · Métodos Lógicos e Dialécticos (1959) · Convite à Filosofia, Convite à Estética, Convite à Psicologia Prática (1961) · Dicionário de Filosofia e Ciências Culturais, four volumes (1963) · Invasão Vertical dos Bárbaros (1967) · A Sabedoria dos Princípios (1967), A Sabedoria da Unidade (1968), A Sabedoria do Ser e do Nada (1968, posthumous, two volumes) · posthumous: O Apocalipse de S. João (1998), A Sabedoria das Leis Eternas (2001), Cristianismo: a religião do Homem (2003), Homens da Tarde (2019, a novel written in the 1940s). Where two years are given, the first is the family-derived catalogue and the second the Portuguese Wikipedia; the disagreement is recorded, not resolved.",
+      "sources": ["icl-catalogo", "wikipedia-pt-mfs", "icl-biografia", "filosofia-concreta-1961-imprint", "pacheco-ufsc-2019", "ramus-verve-2008", "homens-da-tarde-gbooks"]
     },
     {
       "label": "Publisher of his own books",
-      "value": "Founded Editora Logos S.A. and later Editora Matese S.A.; the 1952 first edition of Filosofia e Cosmovisão carries the imprint Edanee. He pioneered door-to-door sales on credit, and the number of copies is a witness's figure in every telling: Braga (2024) writes of “a casa do milhão”, while Jaime Cubero in a 1997 interview said more than two million. This site records both attributions and neither as a fact.",
-      "sources": ["icl-catalogo", "braga-itaca-2024", "ramus-verve-2008"]
+      "value": "Founded Editora Logos S.A. and later Editora Matese S.A.; the 1952 first edition of Filosofia e Cosmovisão carries the imprint Edanee. He pioneered door-to-door sales on credit, and the number of copies is somebody's figure in every telling: Pachêco (2019) writes of “a casa do milhão”, Braga (Revista Filosófica de Coimbra, 2024) of more than a million, and Jaime Cubero, in a 1997 interview quoted by Pachêco, of more than two million. This site records all three attributions and none as a fact.",
+      "sources": ["icl-catalogo", "pacheco-ufsc-2019", "braga-coimbra-2024"]
     },
     {
       "label": "Anarchism",
-      "value": "From 1945 he frequented the anarchist Centro de Cultura Social in São Paulo, where he met Jaime Cubero. His militancy as a Christian anarchist, and his influence on Jaime and Chico Cubero and on Maurício Tragtenberg, are documented by Ramus (Verve, 2008) and Braga (Revista Ítaca, 2024). He refused public posts throughout his life, and taught at the Jesuit Faculdade Nossa Senhora Medianeira at the end of it.",
+      "value": "From 1945 he frequented the anarchist Centro de Cultura Social in São Paulo, where he met Jaime Cubero. His militancy as a Christian anarchist, and his influence on Jaime and Chico Cubero and on Maurício Tragtenberg, are documented by Ramus (Verve, 2008) and Braga (Revista Ítaca, 2024). Pachêco writes that he was obstinate in not accepting public office, but also records his appointment as second substitute to the municipal judge of Pelotas for five years, without knowing whether he served. At the end of his life he taught at the Jesuit Faculdade Nossa Senhora Medianeira.",
       "sources": ["ramus-verve-2008", "braga-itaca-2024", "pacheco-ufsc-2019"]
     },
     {
@@ -134,9 +134,9 @@
       "dateVerified": false,
       "place": "Porto Alegre, RS, Brazil",
       "title": "Law and social sciences in Porto Alegre",
-      "text": "Pachêco places the studies in 1925–1928. The Portuguese Wikipedia and the admirer-run Instituto Cultural Logos biography instead say he graduated in 1930. The two readings are not reconciled by any source consulted, and this project does not choose between them.",
-      "dateNote": "Start year from Pachêco (2019); the completion year is discordant — 1928 against 1930 — and both are recorded.",
-      "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs", "icl-biografia"],
+      "text": "Pachêco's narrative places the law degree in 1925–1928, but two newspaper texts transcribed in Annex H of the same dissertation point to a later end. The Diário Popular of 14 November 1928 still calls him an “academico”, a student; and in A Opinião Pública of 19 December 1930 he writes that he had gone to Porto Alegre to sit his last examinations, having given up a decree that granted the diploma without them, and calls himself “bacharel em direito”. That agrees with the 1930 graduation given by the English Wikipedia and by the admirer-run Instituto Cultural Logos biography. This site follows his own account and dates the end of the studies to 1930.",
+      "dateNote": "Start year from Pachêco (2019) and the admirer-run biography. The end year is 1928 in Pachêco's narrative and 1930 in the subject's own newspaper article; the two newspapers are read here only through Pachêco's transcriptions.",
+      "sources": ["pacheco-ufsc-2019", "wikipedia-en-mfs", "icl-biografia"],
       "threads": ["life"]
     },
     {
@@ -154,10 +154,11 @@
       "year": 1930,
       "date": "1930-12",
       "dateVerified": false,
-      "place": "Rio Grande do Sul, Brazil",
-      "title": "Arrested after criticizing the post-revolution government",
-      "text": "Arrested in December 1930 after publishing criticism of the government installed by that year's revolution. The month is what the biographical accounts give; no arrest record was reached.",
-      "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs"],
+      "place": "Porto Alegre, RS, Brazil",
+      "title": "Detained in Porto Alegre, by his own account over the light and power strike",
+      "text": "By his own account he was detained in Porto Alegre on the day he began his last law examinations, accused of being one of the promoters of the strike of the Light and Power workers, which had begun before he left Pelotas. The account is his article “Porque fui detido”, published on 19 December 1930 in A Opinião Pública, the paper he directed. In it he denies having led or fomented the strike, says that the paper had already declared its solidarity with it, and names a telegram and a letter of his as the evidence used against him. He writes that the detention lasted a few hours, that Flores da Cunha told him nothing stood against him and that he was free to go home, and that Py Crespo had intervened in his favour. The English Wikipedia gives another reason, his harsh criticism of the government installed by the 1930 revolution; his article alludes to “a dictadura” but does not name such criticism as the accusation.",
+      "dateNote": "The article is read here through the transcription in Annex H of Pachêco's dissertation (pp. 154–156); the newspaper itself was not read, and no arrest record was reached. The article does not give the day of the detention, so December is the month it was published.",
+      "sources": ["pacheco-ufsc-2019", "wikipedia-en-mfs"],
       "threads": ["life"]
     },
     {
@@ -195,8 +196,8 @@
       "date": "c. 1950",
       "dateVerified": false,
       "place": "São Paulo, SP, Brazil",
-      "title": "The “first metanoia” — an attributed turning point",
-      "text": "Olavo de Carvalho's essay places a first conversion of thought “no seu quadragésimo terceiro ano”, his forty-third year, which falls around 1950. The framing and the placement are his; no independent record of such an episode was reached, and this entry exists to put the claim on the timeline with its author attached, not to endorse it.",
+      "title": "The “first miracle” — an attributed turning point",
+      "text": "Olavo de Carvalho's essay describes two intellectual “milagres” in his development and places the first “no seu quadragésimo terceiro ano de idade”, his forty-third year, which falls around 1950; it calls a later change his “segunda metanóia”. The framing and the placement are his; no independent record of such an episode was reached, and this entry exists to put the claim on the timeline with its author attached, not to endorse it.",
       "dateNote": "Not a dated event in any source. The year is arithmetic on Olavo de Carvalho's phrase about his forty-third year, and is shown only so the claim has somewhere to sit.",
       "sources": ["olavo-dicta-3-ife"],
       "threads": ["life", "reception"]
@@ -206,8 +207,8 @@
       "date": "1952",
       "dateVerified": false,
       "place": "São Paulo, SP, Brazil",
-      "title": "Filosofia e Cosmovisão opens the Enciclopédia; Vita's dismissive review",
-      "text": "Filosofia e Cosmovisão, volume I of the Enciclopédia das Ciências Filosóficas e Sociais, appeared in 1952 — the first edition under the imprint Edanee, before his own houses took the series over. The Portuguese Wikipedia dates the book to 1954 against the family-derived catalogue's 1952, and the discordance is recorded rather than resolved. Luís Washington Vita, then a fixture of the Brazilian philosophical establishment, reviewed it dismissively in 1953; that review is known to this project only through quotation in the secondary literature, since the Revista Brasileira de Filosofia originals were not reached.",
+      "title": "Filosofia e Cosmovisão opens the Enciclopédia; Vita's 1953 review",
+      "text": "Filosofia e Cosmovisão, volume I of the Enciclopédia das Ciências Filosóficas e Sociais, appeared in 1952 — the first edition under the imprint Edanee, before his own houses took the series over. The Portuguese Wikipedia dates the book to 1954 against the family-derived catalogue's 1952, and the discordance is recorded rather than resolved. Luís Washington Vita reviewed it in the Revista Brasileira de Filosofia in 1953. Pachêco writes that the review keeps to a single point with which Vita disagrees and disregards everything else in the book, and Jorge Jaime, commenting on it, calls philosophical criticism “facciosa”. The original was not reached, so the review is known to this project only through those two accounts.",
       "sources": ["icl-catalogo", "wikipedia-pt-mfs", "pacheco-ufsc-2019"],
       "threads": ["works", "reception"]
     },
@@ -247,8 +248,8 @@
       "dateVerified": false,
       "place": "São Paulo, SP, Brazil",
       "title": "Filosofia Concreta, the Minimax collection and the logic works",
-      "text": "Filosofia Concreta — the book that names his system — is dated 1957 by the family-derived catalogue and 1956 by the Instituto Cultural Logos's own biography page, so the admirer site contradicts itself about the central title of the work it exists to promote. The pocket “Minimax” collection of ten volumes and O Um e o Múltiplo em Platão followed in 1958, and Métodos Lógicos e Dialécticos in 1959. A fourth revised edition of Filosofia Concreta, in three volumes, appeared in 1961.",
-      "sources": ["icl-catalogo", "icl-biografia", "wikipedia-pt-mfs"],
+      "text": "Filosofia Concreta — the book that names his system — is dated 1957 by the family-derived catalogue and 1956 by the Instituto Cultural Logos's own biography page, so the admirer site contradicts itself about the central title of the work it exists to promote. The pocket “Minimax” collection of ten volumes and O Um e o Múltiplo em Platão followed in 1958, and Métodos Lógicos e Dialécticos in 1959. The edition of Filosofia Concreta in three volumes appeared in September 1961. Its imprint page calls it the third and dates the first to April 1957 and the second to August 1959, which supports the catalogue's 1957; the catalogue, however, lists the 1961 edition as the fourth.",
+      "sources": ["icl-catalogo", "icl-biografia", "wikipedia-pt-mfs", "filosofia-concreta-1961-imprint"],
       "threads": ["works"]
     },
     {
@@ -257,8 +258,8 @@
       "dateVerified": false,
       "place": "São Paulo, SP, Brazil",
       "title": "Editora Matese; the Convite series",
-      "text": "The first imprint of his second house, Editora Matese, was his edition of Aristotle's Das Categorias in 1960; Convite à Filosofia, Convite à Estética and Convite à Psicologia Prática followed in 1961. The Convites were written to be sold, and sold they were: door to door and on credit. How many copies is a witness's number in every telling — Braga (2024) writes of “a casa do milhão”, Jaime Cubero in a 1997 interview said more than two million — and this site attributes both rather than adopting either.",
-      "sources": ["icl-catalogo", "braga-itaca-2024", "ramus-verve-2008"],
+      "text": "The first imprint of his second house, Editora Matese, was his edition of Aristotle's Das Categorias in 1960; Convite à Filosofia, Convite à Estética and Convite à Psicologia Prática followed in 1961. The Convites were written to be sold, and sold they were: door to door and on credit. How many copies is somebody's number in every telling — Pachêco (2019) writes of “a casa do milhão”, Braga (Revista Filosófica de Coimbra, 2024) of more than a million, and Jaime Cubero, in a 1997 interview quoted by Pachêco, of more than two million — and this site attributes all three rather than adopting any.",
+      "sources": ["icl-catalogo", "pacheco-ufsc-2019", "braga-coimbra-2024"],
       "threads": ["works", "life"]
     },
     {
@@ -270,16 +271,6 @@
       "text": "Published by Matese in four volumes — the largest single undertaking inside the Enciclopédia, and one of the multi-volume works that make any count of the series ambiguous.",
       "sources": ["icl-catalogo", "wikipedia-pt-mfs"],
       "threads": ["works"]
-    },
-    {
-      "year": 1964,
-      "date": "1964",
-      "dateVerified": false,
-      "place": "São Paulo, SP, Brazil",
-      "title": "Recorded lectures at the Centro Convivium (1964–1967)",
-      "text": "A run of lectures recorded at the Centro Convivium in São Paulo between 1964 and 1967 — the main surviving record of him speaking rather than writing. The dating comes from the admirer-run biography and the family-derived catalogue.",
-      "sources": ["icl-biografia", "pacheco-ufsc-2019"],
-      "threads": ["life", "works"]
     },
     {
       "year": 1967,
@@ -296,10 +287,10 @@
       "date": "1967-08-16",
       "dateVerified": false,
       "place": "São Paulo, SP, Brazil",
-      "title": "Public lecture at the Othon Palace",
-      "text": "A lecture on 16 August 1967, less than eight months before his death. The record consulted gives the date and the venue; the subject of the lecture is not stated there, and this site does not supply one.",
-      "dateNote": "The precise date rests on the admirer-run biography page, which is a family-derived source and has not been checked against a contemporary notice.",
-      "sources": ["icl-biografia", "pacheco-ufsc-2019"],
+      "title": "Lecture on oratory and leadership at the Othon Palace",
+      "text": "A lecture titled “A influência da oratória na formação dos líderes”, given at the Othon Palace Hotel on 16 August 1967, less than eight months before his death. Pachêco's bibliography dates a second talk, “Teilhard de Chardin e a filosofia atual”, to the same day, without naming a venue.",
+      "dateNote": "Date, venue and title come from Pachêco (2019, p. 21 and bibliography), who cites an unpublished typescript collection of the lectures; they have not been checked against a contemporary notice.",
+      "sources": ["pacheco-ufsc-2019"],
       "threads": ["life", "works"]
     },
     {
@@ -327,8 +318,8 @@
       "date": "1968-12-18",
       "dateVerified": true,
       "place": "São Paulo, SP, Brazil",
-      "title": "Vita's tepid obituary; Ladusãns's declaration and the dispatch to Europe",
-      "text": "Luís Washington Vita, who had reviewed him dismissively in 1953, published a tepid obituary in 1968; like the review, it is known here only through quotation in the secondary literature. On 18 December 1968 Pe. Stanislavs Ladusãns SJ signed a declaration calling him a thinker of extraordinary value and a “Filósofo solitário”, and sent his works to faculty libraries in Europe. That declaration — quoted in the daughters' Monografia and through it in Pachêco's dissertation — is also the document that fixes his birth and death dates.",
+      "title": "Vita's obituary; Ladusãns's declaration and the dispatch to Europe",
+      "text": "Luís Washington Vita, who had reviewed Filosofia e Cosmovisão in 1953, published an obituary in the Revista Brasileira de Filosofia in 1968, calling him “o último abencerrage” of a style of philosophical practice begun in Brazil by Tobias Barreto. Pachêco comments that these are not words of criticism but that they do not do the man justice; like the review, the text is known here only through quotation in the secondary literature. On 18 December 1968 Pe. Stanislavs Ladusãns SJ signed a declaration calling him a thinker of extraordinary value and a “Filósofo solitário”, and sent his works to faculty libraries in Europe. That declaration — quoted in the daughters' Monografia and through it in Pachêco's dissertation — is also the document that fixes his birth and death dates.",
       "sources": ["pacheco-ufsc-2019"],
       "threads": ["reception"]
     },
@@ -348,8 +339,8 @@
       "dateVerified": false,
       "place": "Brazil",
       "title": "Olavo de Carvalho first encounters the work",
-      "text": "By his own dating, 1983. He later described himself as the first Brazilian scholar to take the works out of ostracism — his characterization of his own role, recorded here as a claim with an author, and the beginning of the reception vector that carries most of this subject's later visibility.",
-      "sources": ["olavo-dicta-3-ife"],
+      "text": "Pachêco dates the encounter to 1983, fifteen years after the philosopher's death. The third-person author note printed below Olavo de Carvalho's Dicta&Contradicta essay calls him the first Brazilian scholar to take the works out of ostracism — a claim made on his behalf, recorded here as the note's — and the encounter is the beginning of the reception vector that carries most of this subject's later visibility.",
+      "sources": ["pacheco-ufsc-2019", "olavo-dicta-3-ife"],
       "threads": ["reception"]
     },
     {
@@ -369,7 +360,7 @@
       "place": "Brazil",
       "title": "Olavo de Carvalho's O Futuro do Pensamento Brasileiro; the Cubero interview",
       "text": "Olavo de Carvalho published O Futuro do Pensamento Brasileiro and treated the subject in Seminário de Filosofia lectures of 25 and 26 July. On 15 November of the same year Jaime Cubero gave an interview in which he called Mário Ferreira dos Santos his great guru and the most cultured person he had ever met — a witness's characterization from inside the anarchist milieu, recorded as such.",
-      "sources": ["olavo-dicta-3-ife", "ramus-verve-2008"],
+      "sources": ["pacheco-ufsc-2019"],
       "threads": ["reception", "anarchism"]
     },
     {
@@ -399,7 +390,7 @@
       "place": "Bauru, SP, Brazil",
       "title": "Cristianismo: a religião do Homem (EDUSC)",
       "text": "A posthumous title from a university press rather than from the revival publisher — one of the few points where the academic and the commercial channels of his afterlife touch.",
-      "sources": ["icl-catalogo"],
+      "sources": ["ramus-verve-2008"],
       "threads": ["works"]
     },
     {
@@ -430,7 +421,7 @@
       "place": "Online",
       "title": "A five-lesson online course; the IFE repost of the Dicta&Contradicta essay",
       "text": "Olavo de Carvalho taught a five-lesson online course on the work, and the Instituto de Formação e Educação reposted his Dicta&Contradicta essay on him. The repost matters for citation as well as for reception: olavodecarvalho.org is now a hijacked domain serving spam, so the IFE copy is how this project reads the essay at all.",
-      "sources": ["olavo-dicta-3-ife"],
+      "sources": ["pacheco-ufsc-2019", "olavo-dicta-3-ife"],
       "threads": ["reception"]
     },
     {
@@ -449,8 +440,8 @@
       "dateVerified": false,
       "place": "Brazil",
       "title": "Homens da Tarde; Pachêco's dissertation; the FAJE monografia",
-      "text": "É Realizações published Homens da Tarde, a novel he wrote in the 1940s and never published, ISBN 85-80333-69-5. In the same year Elvis Amsterdã do Nascimento Pachêco defended at UFSC the fullest verified biography this project reached, and Mirian Dornas Gomes Pereira submitted a monografia at the Faculdade Jesuíta de Filosofia e Teologia.",
-      "sources": ["homens-da-tarde-gbooks", "pacheco-ufsc-2019", "pereira-faje-2019"],
+      "text": "É Realizações published Homens da Tarde, a novel he wrote in the 1940s and never published, ISBN 85-80333-69-5. The two catalogue records consulted date it 2019; Paulo Fernandes Braga (Revista Ítaca 45, 2026) says it was first released in 2021, while citing it as 2019. Also in 2019, Elvis Amsterdã do Nascimento Pachêco defended at UFSC the fullest verified biography this project reached, and Mirian Dornas Gomes Pereira submitted a monografia at the Faculdade Jesuíta de Filosofia e Teologia.",
+      "sources": ["homens-da-tarde-gbooks", "homens-da-tarde-openlibrary", "braga-itaca-2026", "pacheco-ufsc-2019", "pereira-faje-2019"],
       "threads": ["works", "reception"]
     },
     {
@@ -499,7 +490,7 @@
       "role": "Anarchist militant of the Centro de Cultura Social in São Paulo, where the two met from 1945. In a 1997 interview he called Mário Ferreira dos Santos his great guru and the most cultured person he had known, and gave the highest of the circulating figures for the books sold — more than two million copies. Both are a witness's statements and are attributed as such here.",
       "dates": "1926–1998",
       "country": "Brazil",
-      "sources": ["ramus-verve-2008", "braga-itaca-2024"]
+      "sources": ["pacheco-ufsc-2019", "ramus-verve-2008"]
     },
     {
       "name": "Pe. Stanislavs Ladusãns SJ",
@@ -510,7 +501,7 @@
     },
     {
       "name": "Luís Washington Vita",
-      "role": "Philosopher and historian of Brazilian philosophy; the documented establishment reaction, twice — a dismissive review of Filosofia e Cosmovisão in 1953 and a tepid obituary in 1968. Both texts are known to this project only through quotation in the secondary literature; the Revista Brasileira de Filosofia originals were not reached, so what he actually argued beyond the quoted lines is unverified here.",
+      "role": "Philosopher and historian of Brazilian philosophy; he wrote on the subject twice in the Revista Brasileira de Filosofia — a review of Filosofia e Cosmovisão in 1953, which Pachêco says keeps to a single point of disagreement, and an obituary in 1968, in which Pachêco finds no words of criticism but no adequate portrait either. Both texts are known to this project only through quotation in the secondary literature; the originals were not reached, so what he actually argued beyond the quoted lines is unverified here.",
       "country": "Brazil",
       "sources": ["pacheco-ufsc-2019"]
     },
@@ -522,14 +513,14 @@
     },
     {
       "name": "Olavo de Carvalho",
-      "role": "The reception vector, and a dated one: first encounter 1983, O Futuro do Pensamento Brasileiro and the Seminário lectures in 1997, the É Realizações edition of A Sabedoria das Leis Eternas in 2001, the Dicta&Contradicta essay, a five-lesson course in 2017, and the Guia para o estudo de sua obra in 2020. He described himself as the first Brazilian scholar to take the works out of ostracism; Pachêco, an academic, credits him with the structural map through which anyone with an overview of the philosophy has it. Gazeta do Povo reported in 2018 that he had been replaced as editor of the É Realizações reedition. He is the source of the 52-volume figure and of the “absolute isolation” framing, both attributed on this site and neither adopted.",
+      "role": "The reception vector, and a dated one: first encounter 1983, O Futuro do Pensamento Brasileiro and the Seminário lectures in 1997, the É Realizações edition of A Sabedoria das Leis Eternas in 2001, the Dicta&Contradicta essay, a five-lesson course in 2017, and the Guia para o estudo de sua obra in 2020. The author note below his essay describes him as the first Brazilian scholar to take the works out of ostracism; Pachêco, an academic, credits him with the structural map through which anyone with an overview of the philosophy has it. Gazeta do Povo reported in 2018 that he had been replaced as editor of the É Realizações reedition. He is the source of the 52-volume figure and of the “absolute isolation” framing, both attributed on this site and neither adopted.",
       "dates": "1947–2022",
       "country": "Brazil / USA",
       "sources": ["olavo-dicta-3-ife", "pacheco-ufsc-2019", "gazetadopovo-escorsim-2018", "goodreads-guia-2020"]
     },
     {
       "name": "Edson Manoel de Oliveira Filho",
-      "role": "Founder of É Realizações (1995), the publisher of the revival editions from 2001 — A Sabedoria das Leis Eternas (2001), the single-volume Filosofia Concreta (2009), Homens da Tarde (2019).",
+      "role": "Founder of É Realizações — a cultural space from 1995 and a publishing house from 2000, by Gazeta do Povo's account — the publisher of the revival editions from 2001 — A Sabedoria das Leis Eternas (2001), the single-volume Filosofia Concreta (2009), Homens da Tarde (2019).",
       "country": "Brazil",
       "sources": ["gazetadopovo-escorsim-2018", "skoob-sabedoria-2001"]
     },
@@ -566,7 +557,7 @@
       "founded": "Logos by 1953; Matese by 1960",
       "place": "São Paulo, Brazil",
       "relation": "His own publishing houses, and the reason nearly every date in the bibliography is a commercial fact as well as a bibliographic one: he wrote, printed, and sold the books himself, door to door and on credit. The first edition of Filosofia e Cosmovisão (1952) predates both and carries the imprint Edanee; Das Categorias de Aristóteles (1960) is the first Matese imprint recorded here.",
-      "sources": ["icl-catalogo", "pacheco-ufsc-2019", "braga-itaca-2024"]
+      "sources": ["icl-catalogo", "pacheco-ufsc-2019", "braga-coimbra-2024"]
     },
     {
       "name": "Centro de Cultura Social",
@@ -583,22 +574,15 @@
       "sources": ["pacheco-ufsc-2019", "icl-catalogo"]
     },
     {
-      "name": "Centro Convivium",
-      "founded": "venue 1964–1967",
-      "place": "São Paulo, Brazil",
-      "relation": "The venue of the lectures recorded between 1964 and 1967 — the principal surviving record of him speaking. The dating comes from the family-derived biography.",
-      "sources": ["icl-biografia", "pacheco-ufsc-2019"]
-    },
-    {
       "name": "Faculdade Nossa Senhora Medianeira",
       "founded": "teaching post at the end of his life",
       "place": "São Paulo, Brazil",
-      "relation": "The Jesuit faculty where he taught at the end of his life — the one teaching post he accepted, in a life otherwise marked by refusing public positions. It closes the circle opened by the Jesuit schooling of 1916–1924.",
+      "relation": "The Jesuit faculty where he taught at the end of his life — a post Pachêco sets against his obstinacy in not accepting public office. It closes the circle opened by the Jesuit schooling of 1916–1924.",
       "sources": ["pacheco-ufsc-2019"]
     },
     {
       "name": "É Realizações",
-      "founded": "1995",
+      "founded": "1995 as a cultural space; publishing house from 2000",
       "place": "São Paulo, Brazil",
       "relation": "The revival publisher, founded by Edson Manoel de Oliveira Filho: A Sabedoria das Leis Eternas (2001, edited by Olavo de Carvalho), the single-volume Filosofia Concreta (2009), Homens da Tarde (2019). Gazeta do Povo reported on 8 May 2018 that the reedition was running late and that Olavo de Carvalho had been replaced as its editor, with the editorial treatment changed — that is the column's account. The house's own “Nota” on the matter exists as an academia.edu upload that this project could not reach, and its contents are therefore not characterized here in any direction. The publisher's own site was unreachable when checked.",
       "sources": ["gazetadopovo-escorsim-2018", "skoob-sabedoria-2001", "amazon-filosofia-concreta-2009", "homens-da-tarde-gbooks"]
@@ -635,7 +619,7 @@
       },
       {
         "title": "“Silenced” or “independent”? — two framings, both attributed",
-        "text": "One reading holds that he was marginalized: Jorge Jaime wrote in 2000 that a Brazilian philosopher had been condemned to silence throughout his life and called the criticism of him “facciosa”; Ladusãns called him a solitary philosopher in 1968; Olavo de Carvalho describes a Vico-like absolute isolation and a wall of silence after his death, floats a possible PCB contribution to it after the Caio Prado Júnior debate, and then concludes against his own hypothesis — Brazil ignored the philosopher, he writes, simply because it did not know what he was talking about. The other reading holds that much of the distance was chosen: Pachêco notes that he was obstinate in creating his own position and in refusing public office, though he did accept the late Jesuit teaching post; a man selling books by the hundreds of thousands door to door is not straightforwardly an ignored man; and Olavo himself concedes that the books' omissions, truncated sentences and general proofing errors made them a torment to read — an explanation, in his phrase, that explains without justifying. This site records both framings with their authors and adjudicates neither.",
+        "text": "One reading holds that he was marginalized: Jorge Jaime wrote in 2000 that a Brazilian philosopher had been condemned to silence throughout his life and called the criticism of him “facciosa”; Ladusãns called him a solitary philosopher in 1968; Olavo de Carvalho describes a Vico-like absolute isolation and a wall of silence after his death, floats a possible PCB contribution to it after the Caio Prado Júnior debate, and then concludes against his own hypothesis — Brazil ignored the philosopher, he writes, simply because it did not know what he was talking about. The other reading holds that much of the distance was chosen: Pachêco notes that he was obstinate in creating his own position and in refusing public office, though he did accept the late Jesuit teaching post and had once been appointed a substitute municipal judge in Pelotas; a man whose sales Pachêco puts at “a casa do milhão” is not straightforwardly an ignored man, though Pachêco's own reading is that he was sold but not read; and Olavo himself concedes that the books' omissions, truncated sentences and general proofing errors made them a torment to read — an explanation, in his phrase, that explains without justifying. This site records both framings with their authors and adjudicates neither.",
         "sources": ["olavo-dicta-3-ife", "pacheco-ufsc-2019", "braga-itaca-2024"]
       },
       {
@@ -679,10 +663,10 @@
     },
     {
       "id": "pacheco-ufsc-2019",
-      "title": "Elvis Amsterdã do Nascimento Pachêco — doctoral dissertation on Mário Ferreira dos Santos (2019)",
+      "title": "Elvis Amsterdã do Nascimento Pachêco — master's dissertation on Mário Ferreira dos Santos (2019)",
       "url": "https://repositorio.ufsc.br/handle/123456789/214983",
       "publisher": "Universidade Federal de Santa Catarina",
-      "publisherNote": "Academic, and the richest verified biography reached by this project — most of the life record here passes through it, and through the daughters' Monografia (2001) that it quotes, including Ladusãns's declaration and the Pelotas newspaper evidence that the Biblioteca Nacional's geo-block put out of direct reach. The author routes his reading through Olavo de Carvalho's structural map and says so, which is worth knowing when weighing his framing of the reception. The handle page is JavaScript-walled; the PDF bitstream serves to a browser user-agent.",
+      "publisherNote": "Academic — a master's dissertation of 164 pages — and the richest verified biography reached by this project — most of the life record here passes through it, and through the daughters' Monografia (2001) that it quotes, including Ladusãns's declaration and the Pelotas newspaper evidence that the Biblioteca Nacional's geo-block put out of direct reach. It is also where this site reads Jaime Cubero's 1997 interview (pp. 51–52), which is testimony and is attributed as such. The author routes his reading through Olavo de Carvalho's structural map and says so, which is worth knowing when weighing his framing of the reception. The handle page is JavaScript-walled; the PDF bitstream serves to a browser user-agent.",
       "type": "academic"
     },
     {
@@ -706,7 +690,7 @@
       "title": "Ramus — Mário Ferreira dos Santos and Brazilian anarchism, Verve (2008)",
       "url": "https://revistas.pucsp.br/verve/article/download/5203/3736",
       "publisher": "Verve (PUC-SP)",
-      "publisherNote": "Academic, from the anarchist-studies field; the principal documentation of his militancy as a Christian anarchist at the Centro de Cultura Social and of his influence on the Cubero brothers and Maurício Tragtenberg. It also carries Jaime Cubero's 1997 interview statements, which are testimony and are attributed as such.",
+      "publisherNote": "Academic, from the anarchist-studies field; the principal documentation of his militancy as a Christian anarchist at the Centro de Cultura Social and of his influence on the Cubero brothers and Maurício Tragtenberg.",
       "type": "academic"
     },
     {
@@ -714,7 +698,7 @@
       "title": "Paulo H. F. S. F. Braga — study on Mário Ferreira dos Santos, Revista Ítaca 40 (2024), pp. 241–275",
       "url": "https://revistas.ufrj.br/index.php/Itaca/article/download/62182/40875",
       "publisher": "Revista Ítaca (UFRJ)",
-      "publisherNote": "Academic; a recent reading that does not route through the revival's framing, and the source of “a casa do milhão” as the figure for copies sold — a figure attributed to it here, not adopted.",
+      "publisherNote": "Academic; a recent reading that does not route through the revival's framing. It gives no sales figure.",
       "type": "academic"
     },
     {
@@ -722,7 +706,15 @@
       "title": "Paulo H. F. S. F. Braga — review, Revista Filosófica de Coimbra 66 (2024), DOI 10.14195/0872-0851_66_8",
       "url": "https://impactum-journals.uc.pt/rfc/article/download/14352/10025/66247",
       "publisher": "Revista Filosófica de Coimbra (Universidade de Coimbra)",
-      "publisherNote": "Academic; the Portuguese end of the 2024 reception, and the record through which this project knows of Elvis Amsterdã's 2023 Vida e Obra de Mário Ferreira dos Santos.",
+      "publisherNote": "Academic; the Portuguese end of the 2024 reception, and the record through which this project knows of Elvis Amsterdã's 2023 Vida e Obra de Mário Ferreira dos Santos. It also credits him with introducing the sale of books on credit in Brazil and gives more than a million copies sold (p. 483), a figure attributed to it here, not adopted.",
+      "type": "academic"
+    },
+    {
+      "id": "braga-itaca-2026",
+      "title": "Paulo Fernandes Braga — Uma análise do romance filosófico “Homens da Tarde” de Mário Ferreira dos Santos, Revista Ítaca 45, vol. I (2026)",
+      "url": "https://revistas.ufrj.br/index.php/Itaca/article/download/68694/47042",
+      "publisher": "Revista Ítaca (UFRJ)",
+      "publisherNote": "Academic; cited here only for its dating of the novel, which is not consistent: it gives 2021 as the first release and cites the book as 2019.",
       "type": "academic"
     },
     {
@@ -738,7 +730,7 @@
       "title": "Mário Ferreira dos Santos e o nosso futuro — Olavo de Carvalho",
       "url": "http://ife.org.br/mario-ferreira-dos-santos-e-o-nosso-futuro-por-olavo-de-carvalho/",
       "publisher": "Instituto de Formação e Educação (IFE)",
-      "publisherNote": "Sympathetic, and effectively the revival's manifesto: it is the source of the 52-volume figure, of the “absolute isolation” and “wall of silence” framings, of the undated Caio Prado Júnior debate, and of the “first metanoia” in his forty-third year. Everything taken from it on this site is attributed to its author. It also contains a factual error that travels — it gives his age at death as 65, and he was 61. First published in Dicta&Contradicta 3 and read here through the IFE repost, because olavodecarvalho.org is a hijacked domain serving spam.",
+      "publisherNote": "Sympathetic, and effectively the revival's manifesto: it is the source of the 52-volume figure, of the “absolute isolation” and “wall of silence” framings, of the undated Caio Prado Júnior debate, and of the “primeiro milagre” placed in his forty-third year. Everything taken from it on this site is attributed to its author. It also contains a factual error that travels — it gives his age at death as 65, and he was 61. First published in Dicta&Contradicta 3 and read here through the IFE repost, because olavodecarvalho.org is a hijacked domain serving spam.",
       "type": "analysis"
     },
     {
@@ -762,7 +754,15 @@
       "title": "Biografia e fotos — Mário Ferreira dos Santos",
       "url": "https://www.institutoculturallogos.com/p/biografia-e-fotos.html",
       "publisher": "Instituto Cultural Logos (institutoculturallogos.com)",
-      "publisherNote": "Admirer-run biography page, family-derived. It contradicts the same site's own catalogue on the year of Filosofia Concreta, which is why both years appear on this site and neither is adopted.",
+      "publisherNote": "Admirer-run biography page, family-derived. It contradicts the same site's own catalogue on the year of Filosofia Concreta, which is why both years appear on this site; the imprint page of the 1961 edition gives April 1957 for the first.",
+      "type": "web"
+    },
+    {
+      "id": "filosofia-concreta-1961-imprint",
+      "title": "Filosofia Concreta, tomo 1 (Livraria e Editora Logos, 3rd edition, September 1961) — imprint page",
+      "url": "https://archive.org/details/filosofia-concreta-mario-ferreira-dos-santos",
+      "publisher": "Internet Archive",
+      "publisherNote": "Scan of the 1961 edition uploaded by a third party, cited only for its imprint page, which was read as an image: first edition April 1957, second August 1959, third September 1961. Not republished here.",
       "type": "web"
     },
     {
@@ -810,7 +810,15 @@
       "title": "Homens da Tarde (É Realizações, 2019) — catalogue record",
       "url": "https://books.google.com/books/about/Homens_da_Tarde.html?id=ALGtDwAAQBAJ",
       "publisher": "Google Books",
-      "publisherNote": "Catalogue database, used for the 2019 posthumous publication of the 1940s novel and its ISBN.",
+      "publisherNote": "Catalogue database, used for the 2019 posthumous publication of the 1940s novel. This record carries another ISBN (978-85-8033-385-5) than the one given on this site, which is in the Open Library record.",
+      "type": "database"
+    },
+    {
+      "id": "homens-da-tarde-openlibrary",
+      "title": "Homens da Tarde (É Realizações, 2019) — edition record",
+      "url": "https://openlibrary.org/books/OL61869386M/Homens_da_tarde",
+      "publisher": "Open Library",
+      "publisherNote": "Catalogue database, used for the ISBN of the 2019 edition (85-80333-69-5).",
       "type": "database"
     },
     {
