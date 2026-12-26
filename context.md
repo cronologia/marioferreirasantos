@@ -9,8 +9,9 @@ Read `AGENTS.md` first (operating rules); this file is orientation.
 own publisher. Raised in Pelotas, Rio Grande do Sul, where his Portuguese
 father — actor, impresario and a pioneer of Brazilian cinema — had settled the
 family in 1909; educated by the Jesuits at the Gymnasio Gonzaga (1916–1924);
-law and social sciences in Porto Alegre; journalism and an arrest in December
-1930. He translated for the Livraria do Globo in 1943–44 and moved to São Paulo
+law and social sciences in Porto Alegre, with the last examinations in December
+1930; journalism, and a detention of a few hours in Porto Alegre that same month,
+on the accusation of promoting the Light and Power strike. He translated for the Livraria do Globo in 1943–44 and moved to São Paulo
 in 1945 in financial difficulty, where he began frequenting the anarchist
 **Centro de Cultura Social**.
 
@@ -20,7 +21,8 @@ From 1946 he published — at first under the pseudonyms **Dan Andersen** and
 Retórica* (1953, twelve editions) paid for the philosophy; the philosophy was
 the **Enciclopédia das Ciências Filosóficas e Sociais**, opened by *Filosofia e
 Cosmovisão* in 1952 and left unfinished at his death. He sold door to door on
-credit, refused public posts all his life, and accepted exactly one teaching
+credit, was "obstinado" in not accepting public office (Pachêco, p. 33) though once
+appointed second substitute to the municipal judge of Pelotas, and accepted a teaching
 position, at the Jesuit Faculdade Nossa Senhora Medianeira, at the end of it.
 
 Why this project exists in the family: he is the philosopher the Brazilian
@@ -52,9 +54,19 @@ a place where it is not overwritten by the revival's framing.
    absolute isolation and a wall of silence — then argues *against* his own
    PCB-retaliation hypothesis and concludes Brazil ignored him because it did
    not understand him. Against all that: Pachêco's "obstinate" refusal of
-   public office, a Jesuit faculty post accepted at the end, and hundreds of
-   thousands of books sold door to door. Every one of these is somebody's
+   public office, a Jesuit faculty post accepted at the end, and sales Pachêco
+   puts at "a casa do milhão". Every one of these is somebody's
    sentence, and the site keeps the somebody attached.
+
+## Withdrawn for lack of a source (2026-12-26)
+
+- **Centro Convivium, 1964–1967.** An event and an organization entry said that
+  lectures were recorded there. "Convivium" appears in neither source they
+  cited: not in the text of Pachêco's dissertation (control: "Othon" is found by
+  the same search) nor on the Instituto Cultural Logos biography page. The only
+  trace found is an online recording whose uploader titled it "Palestra no
+  Centro Convivium, 1694" [sic]. It is a lead; restore the entries only with a
+  source for the venue and the dates.
 
 ## Disambiguations that matter
 

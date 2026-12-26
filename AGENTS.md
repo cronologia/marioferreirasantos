@@ -45,7 +45,13 @@ compiles it into static HTML served by GitHub Pages.
    to his Nietzsche translation), **not** a book, and is **not** *O Homem que
    Nasceu Póstumo* (1954). Schooling was the Jesuit **Gymnasio Gonzaga, Pelotas,
    1916–1924**, not the Ginásio Anchieta. No **Kierkegaard** translation appears
-   in any catalogue consulted.
+   in any catalogue consulted. The December 1930 detention was in **Porto
+   Alegre**, on the accusation of promoting the Light and Power strike, by his
+   own article (Pachêco, Annex H, pp. 154–156), and he was still sitting his law
+   examinations then. The 1961 *Filosofia Concreta* is the **third** edition by
+   its imprint page, though the catalogue says fourth. "A casa do milhão" and
+   Jaime Cubero's 1997 interview are in **Pachêco** (pp. 21, 51–52), not in Braga
+   (Ítaca) or Ramus. Pachêco 2019 is a **master's** dissertation.
 5. **Three negative findings are load-bearing.** There is **no DHBB entry** for
    the philosopher (checked with a positive control: the only match was an
    unrelated "Ferreira dos Santos" born 1894). **No estate site is confirmed to
@@ -62,11 +68,12 @@ compiles it into static HTML served by GitHub Pages.
    dispute: Gazeta do Povo's 2018 column is *the column's account*, and É
    Realizações' own "Nota" is **unread** (bot-walled), so its position is not
    characterized here in any direction — not even as disagreement.
-7. **Vita's two texts are known only through quotation.** The dismissive 1953
-   review and the tepid 1968 obituary reach this project through the secondary
+7. **Vita's two texts are known only through quotation.** The 1953
+   review and the 1968 obituary reach this project through the secondary
    literature; the *Revista Brasileira de Filosofia* originals were not read.
    Anything said about them beyond the quoted lines is unverified, and must be
-   marked as such until someone reads the originals.
+   marked as such until someone reads the originals. An adjective for either text
+   needs an owner.
 8. **The COF corpus is cited, never republished, and never quoted verbatim.**
    He saturates it (queries hit the result limit), so this dataset carries
    **exactly one COF event and one COF fact**, both paraphrase, both naming the
