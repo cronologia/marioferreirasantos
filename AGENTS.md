@@ -46,8 +46,8 @@ compiles it into static HTML served by GitHub Pages.
    Nasceu Póstumo* (1954). Schooling was the Jesuit **Gymnasio Gonzaga, Pelotas,
    1916–1924**, not the Ginásio Anchieta. No **Kierkegaard** translation appears
    in any catalogue consulted. The December 1930 detention was in **Porto
-   Alegre**, on the accusation of promoting the Light and Power strike, by his
-   own article (Pachêco, Annex H, pp. 154–156), and he was still sitting his law
+   Alegre**, on the accusation of promoting the Light and Power strike, by
+   Santos's own account (Pachêco, Annex H, pp. 154–156), and he was still sitting his law
    examinations then. The 1961 *Filosofia Concreta* is the **third** edition by
    its imprint page, though the catalogue says fourth. "A casa do milhão" and
    Jaime Cubero's 1997 interview are in **Pachêco** (pp. 21, 51–52), not in Braga

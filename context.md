@@ -11,7 +11,7 @@ father — actor, impresario and a pioneer of Brazilian cinema — had settled t
 family in 1909; educated by the Jesuits at the Gymnasio Gonzaga (1916–1924);
 law and social sciences in Porto Alegre, with the last examinations in December
 1930; journalism, and a detention of a few hours in Porto Alegre that same month,
-on the accusation of promoting the Light and Power strike. He translated for the Livraria do Globo in 1943–44 and moved to São Paulo
+by his own account on the accusation of promoting the Light and Power strike. He translated for the Livraria do Globo in 1943–44 and moved to São Paulo
 in 1945 in financial difficulty, where he began frequenting the anarchist
 **Centro de Cultura Social**.
 
