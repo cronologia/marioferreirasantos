@@ -98,6 +98,7 @@
   ],
   "events": [
     {
+      "id": "born-in-tiete-sao-paulo",
       "year": 1907,
       "date": "1907-01-03",
       "dateVerified": true,
@@ -108,6 +109,7 @@
       "threads": ["life"]
     },
     {
+      "id": "family-settles-in-pelotas",
       "year": 1909,
       "date": "1909",
       "dateVerified": false,
@@ -119,6 +121,7 @@
       "threads": ["life"]
     },
     {
+      "id": "jesuit-schooling-at-the-gymnasio-gonzaga",
       "year": 1916,
       "date": "1916",
       "dateVerified": false,
@@ -129,6 +132,7 @@
       "threads": ["life"]
     },
     {
+      "id": "law-and-social-sciences-in-porto-alegre",
       "year": 1925,
       "date": "1925",
       "dateVerified": false,
@@ -140,6 +144,7 @@
       "threads": ["life"]
     },
     {
+      "id": "court-debut-praised-in-the-pelotas-press",
       "year": 1928,
       "date": "1928-11-14",
       "dateVerified": false,
@@ -151,6 +156,7 @@
       "threads": ["life"]
     },
     {
+      "id": "detained-in-porto-alegre",
       "year": 1930,
       "date": "1930-12",
       "dateVerified": false,
@@ -162,6 +168,7 @@
       "threads": ["life"]
     },
     {
+      "id": "translator-for-the-livraria-do-globo",
       "year": 1943,
       "date": "1943",
       "dateVerified": false,
@@ -172,6 +179,7 @@
       "threads": ["life", "works"]
     },
     {
+      "id": "moves-to-sao-paulo-the-centro-de-cultura-social",
       "year": 1945,
       "date": "1945",
       "dateVerified": false,
@@ -182,6 +190,7 @@
       "threads": ["life", "anarchism"]
     },
     {
+      "id": "pseudonymous-debut-with-editora-sagitario",
       "year": 1946,
       "date": "1946",
       "dateVerified": false,
@@ -192,6 +201,7 @@
       "threads": ["life", "works"]
     },
     {
+      "id": "first-miracle-an-attributed-turning-point",
       "year": 1950,
       "date": "c. 1950",
       "dateVerified": false,
@@ -203,6 +213,7 @@
       "threads": ["life", "reception"]
     },
     {
+      "id": "filosofia-e-cosmovisao-opens-the-enciclopedia",
       "year": 1952,
       "date": "1952",
       "dateVerified": false,
@@ -213,6 +224,7 @@
       "threads": ["works", "reception"]
     },
     {
+      "id": "editora-logos-the-production-run-begins",
       "year": 1953,
       "date": "1953",
       "dateVerified": false,
@@ -223,6 +235,7 @@
       "threads": ["works"]
     },
     {
+      "id": "o-homem-que-nasceu-postumo-and-analise-dialetica",
       "year": 1954,
       "date": "1954",
       "dateVerified": false,
@@ -233,6 +246,7 @@
       "threads": ["works"]
     },
     {
+      "id": "four-titles-in-one-year",
       "year": 1956,
       "date": "1956",
       "dateVerified": false,
@@ -243,6 +257,7 @@
       "threads": ["works"]
     },
     {
+      "id": "filosofia-concreta-the-minimax-collection",
       "year": 1957,
       "date": "1957",
       "dateVerified": false,
@@ -253,6 +268,7 @@
       "threads": ["works"]
     },
     {
+      "id": "editora-matese-the-convite-series",
       "year": 1960,
       "date": "1960",
       "dateVerified": false,
@@ -263,6 +279,7 @@
       "threads": ["works", "life"]
     },
     {
+      "id": "dicionario-de-filosofia-e-ciencias-culturais",
       "year": 1963,
       "date": "1963",
       "dateVerified": false,
@@ -273,6 +290,7 @@
       "threads": ["works"]
     },
     {
+      "id": "invasao-vertical-dos-barbaros-and-a-sabedoria",
       "year": 1967,
       "date": "1967",
       "dateVerified": false,
@@ -283,6 +301,7 @@
       "threads": ["works"]
     },
     {
+      "id": "lecture-on-oratory-and-leadership-at-the-othon",
       "year": 1967,
       "date": "1967-08-16",
       "dateVerified": false,
@@ -294,6 +313,7 @@
       "threads": ["life", "works"]
     },
     {
+      "id": "last-sabedoria-volumes",
       "year": 1968,
       "date": "1968",
       "dateVerified": false,
@@ -304,6 +324,7 @@
       "threads": ["works"]
     },
     {
+      "id": "dies-in-sao-paulo-aged-61",
       "year": 1968,
       "date": "1968-04-11",
       "dateVerified": true,
@@ -314,6 +335,7 @@
       "threads": ["life"]
     },
     {
+      "id": "vitas-obituary",
       "year": 1968,
       "date": "1968-12-18",
       "dateVerified": true,
@@ -324,6 +346,7 @@
       "threads": ["reception"]
     },
     {
+      "id": "meu-filosofar-positivo-e-concreto-in-rumos",
       "year": 1976,
       "date": "1976",
       "dateVerified": false,
@@ -334,6 +357,7 @@
       "threads": ["reception", "life"]
     },
     {
+      "id": "olavo-de-carvalho-first-encounters-the-work",
       "year": 1983,
       "date": "1983",
       "dateVerified": false,
@@ -344,6 +368,7 @@
       "threads": ["reception"]
     },
     {
+      "id": "first-academic-dissertation-on-him",
       "year": 1988,
       "date": "1988",
       "dateVerified": false,
@@ -354,6 +379,7 @@
       "threads": ["reception"]
     },
     {
+      "id": "olavo-de-carvalhos-o-futuro-do-pensamento",
       "year": 1997,
       "date": "1997",
       "dateVerified": false,
@@ -364,6 +390,7 @@
       "threads": ["reception", "anarchism"]
     },
     {
+      "id": "posthumous-republication-resumes",
       "year": 1998,
       "date": "1998",
       "dateVerified": false,
@@ -374,6 +401,7 @@
       "threads": ["works", "reception"]
     },
     {
+      "id": "e-realizacoes-begins-the-revival-edition",
       "year": 2001,
       "date": "2001",
       "dateVerified": true,
@@ -384,6 +412,7 @@
       "threads": ["works", "reception"]
     },
     {
+      "id": "cristianismo-a-religiao-do-homem-edusc",
       "year": 2003,
       "date": "2003",
       "dateVerified": false,
@@ -394,6 +423,7 @@
       "threads": ["works"]
     },
     {
+      "id": "discussed-in-olavo-de-carvalhos-curso-online",
       "year": 2009,
       "date": "2009-07-11",
       "dateVerified": false,
@@ -405,6 +435,7 @@
       "threads": ["reception"]
     },
     {
+      "id": "e-realizacoes-publishes-filosofia-concreta",
       "year": 2009,
       "date": "2009-09-01",
       "dateVerified": true,
@@ -415,6 +446,7 @@
       "threads": ["works", "reception"]
     },
     {
+      "id": "five-lesson-online-course",
       "year": 2017,
       "date": "2017",
       "dateVerified": false,
@@ -425,6 +457,7 @@
       "threads": ["reception"]
     },
     {
+      "id": "gazeta-do-povo-reports-the-e-realizacoes",
       "year": 2018,
       "date": "2018-05-08",
       "dateVerified": true,
@@ -435,6 +468,7 @@
       "threads": ["reception", "works"]
     },
     {
+      "id": "homens-da-tarde",
       "year": 2019,
       "date": "2019",
       "dateVerified": false,
@@ -445,6 +479,7 @@
       "threads": ["works", "reception"]
     },
     {
+      "id": "olavo-de-carvalhos-guia-para-o-estudo-de-sua",
       "year": 2020,
       "date": "2020-09",
       "dateVerified": false,
@@ -456,6 +491,7 @@
       "threads": ["reception"]
     },
     {
+      "id": "academic-reception-broadens-beyond-the-revival",
       "year": 2024,
       "date": "2024",
       "dateVerified": false,
@@ -468,24 +504,28 @@
   ],
   "figures": [
     {
+      "id": "francisco-dias-ferreira-dos-santos",
       "name": "Francisco Dias Ferreira dos Santos",
       "role": "Father. Portuguese, from Porto; a godson of Camilo Castelo Branco; actor, theatre impresario and a pioneer of cinema in Brazil (Guarany Filmes, Pelotas; O Crime dos Banhados, 1914). A Freemason and an anticlerical who nonetheless placed his son with the Jesuits. His son's own published description of him was edited between versions: the 1976 Loyola text drops “Grão-mestre da Maçonaria”.",
       "country": "Portugal / Brazil",
       "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs"]
     },
     {
+      "id": "yolanda-duro-lhullier-dos-santos",
       "name": "Yolanda Duro Lhullier dos Santos",
       "role": "Wife; married in 1929. The marriage and the household belong to the family-sourced cluster of the record — they are documented through the daughters' Monografia and the biographies built on it, not through independent civil records reached by this project.",
       "country": "Brazil",
       "sources": ["pacheco-ufsc-2019", "wikipedia-pt-mfs"]
     },
     {
+      "id": "yolanda-lhullier-dos-santos-and-nadiejda-santos",
       "name": "Yolanda Lhullier dos Santos and Nadiejda Santos Nunes Galvão",
       "role": "Daughters, and co-authors of the Monografia sobre Mário Ferreira dos Santos (2001) — the family document that nearly all the biographical detail on this site passes through, including Ladusãns's declaration and the catalogue of works. Nadiejda also gave a filmed testimony about her father, which this project has listed but not mined.",
       "country": "Brazil",
       "sources": ["pacheco-ufsc-2019", "nadiejda-depoimento-yt", "icl-catalogo"]
     },
     {
+      "id": "jaime-cubero",
       "name": "Jaime Cubero",
       "role": "Anarchist militant of the Centro de Cultura Social in São Paulo, where the two met from 1945. In a 1997 interview he called Mário Ferreira dos Santos his great guru and the most cultured person he had known, and gave the highest of the circulating figures for the books sold — more than two million copies. Both are a witness's statements and are attributed as such here.",
       "dates": "1926–1998",
@@ -493,6 +533,7 @@
       "sources": ["pacheco-ufsc-2019", "ramus-verve-2008"]
     },
     {
+      "id": "pe-stanislavs-ladusans-sj",
       "name": "Pe. Stanislavs Ladusãns SJ",
       "role": "Latvian-born Jesuit philosopher in Brazil. His declaration of 18 December 1968 — calling the subject a thinker of extraordinary value and a “Filósofo solitário” — fixes the birth and death dates used here, and he sent the works to faculty libraries in Europe. He also organized Rumos da Filosofia Atual no Brasil (Loyola, 1976), where the subject's self-presentation was published posthumously.",
       "dates": "1912–1993",
@@ -500,18 +541,21 @@
       "sources": ["pacheco-ufsc-2019"]
     },
     {
+      "id": "luis-washington-vita",
       "name": "Luís Washington Vita",
       "role": "Philosopher and historian of Brazilian philosophy; he wrote on the subject twice in the Revista Brasileira de Filosofia — a review of Filosofia e Cosmovisão in 1953, which Pachêco says keeps to a single point of disagreement, and an obituary in 1968, in which Pachêco finds no words of criticism but no adequate portrait either. Both texts are known to this project only through quotation in the secondary literature; the originals were not reached, so what he actually argued beyond the quoted lines is unverified here.",
       "country": "Brazil",
       "sources": ["pacheco-ufsc-2019"]
     },
     {
+      "id": "jorge-jaime",
       "name": "Jorge Jaime",
       "role": "Historian of Brazilian philosophy. In the second volume of his História da Filosofia no Brasil (2000) he gave the subject a chapter, called him “o portentoso criador da filosofia concreta”, and wrote that a Brazilian philosopher had been condemned to silence throughout his life. That framing of the reception is his, and is recorded here as his.",
       "country": "Brazil",
       "sources": ["pacheco-ufsc-2019"]
     },
     {
+      "id": "olavo-de-carvalho",
       "name": "Olavo de Carvalho",
       "role": "The reception vector, and a dated one: first encounter 1983, O Futuro do Pensamento Brasileiro and the Seminário lectures in 1997, the É Realizações edition of A Sabedoria das Leis Eternas in 2001, the Dicta&Contradicta essay, a five-lesson course in 2017, and the Guia para o estudo de sua obra in 2020. The author note below his essay describes him as the first Brazilian scholar to take the works out of ostracism; Pachêco, an academic, credits him with the structural map through which anyone with an overview of the philosophy has it. Gazeta do Povo reported in 2018 that he had been replaced as editor of the É Realizações reedition. He is the source of the 52-volume figure and of the “absolute isolation” framing, both attributed on this site and neither adopted.",
       "dates": "1947–2022",
@@ -519,18 +563,21 @@
       "sources": ["olavo-dicta-3-ife", "pacheco-ufsc-2019", "gazetadopovo-escorsim-2018", "goodreads-guia-2020"]
     },
     {
+      "id": "edson-manoel-de-oliveira-filho",
       "name": "Edson Manoel de Oliveira Filho",
       "role": "Founder of É Realizações — a cultural space from 1995 and a publishing house from 2000, by Gazeta do Povo's account — the publisher of the revival editions from 2001 — A Sabedoria das Leis Eternas (2001), the single-volume Filosofia Concreta (2009), Homens da Tarde (2019).",
       "country": "Brazil",
       "sources": ["gazetadopovo-escorsim-2018", "skoob-sabedoria-2001"]
     },
     {
+      "id": "elvis-amsterda-do-nascimento-pacheco",
       "name": "Elvis Amsterdã do Nascimento Pachêco",
       "role": "Author of the 2019 UFSC dissertation, the fullest verified biography this project reached, and of Vida e Obra de Mário Ferreira dos Santos (Danúbio, 2023). He routes his reading through Olavo de Carvalho's structural map explicitly and says so.",
       "country": "Brazil",
       "sources": ["pacheco-ufsc-2019", "braga-coimbra-2024"]
     },
     {
+      "id": "paulo-h-f-s-f-braga",
       "name": "Paulo H. F. S. F. Braga",
       "role": "Author of the 2024 study in Revista Ítaca 40 (UFRJ) and of a 2024 review in the Revista Filosófica de Coimbra — an academic reading of the anarchist milieu and of the publishing enterprise that does not route through the revival's framing.",
       "country": "Brazil / Portugal",
@@ -644,6 +691,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-pt-mfs",
